@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: securitydemo
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/rkdb?useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 9091
+  servlet:
+    context-path: /security-demo
